@@ -7,7 +7,8 @@ DRS (Dynamic Realtime Simulations) is the overarching brand name for my developm
 | Repository | What it is |
 |---|---|
 | [DrsXrFramework](https://github.com/DrStevenWright/DrsXrFramework) | Cross-platform multiplayer XR framework for Unreal Engine (in development). |
-| [DrsXrTestProject](https://github.com/DrStevenWright/DrsXrTestProject) | Host project for developing and testing the DRS XR framework. |
+| [DrsXrTestProject](https://github.com/DrStevenWright/DrsXrTestProject) | Development host project for the DRS XR framework. |
+| [DrsXrProject](https://github.com/DrStevenWright/DrsXrProject) | Clean host project for the DRS XR framework. |
 
 ## Supporting repositories
 
